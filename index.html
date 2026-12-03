@@ -33,7 +33,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--leaf);outline-o
 #proposal.go .txt>*{animation-play-state:running}
 .cov{position:absolute;inset:0;z-index:6;background:#6b3f1d;overflow:hidden;cursor:pointer;transition:opacity .8s}
 .cov.off{opacity:0;pointer-events:none}
-.pic{position:absolute;left:50%;top:50%;width:max(100%,calc(100vh*.5766));width:max(100%,calc(100dvh*.5766));aspect-ratio:591/1025;transform:translate(-50%,-50%);background:url(assets/image1.jpg) center/100% 100% no-repeat}
+.pic{position:absolute;left:50%;top:50%;width:max(100%,calc(100vh*.5766));width:max(100%,calc(100dvh*.5766));aspect-ratio:591/1025;transform:translate(-50%,-50%);background:url(image1.jpg) center/100% 100% no-repeat}
 .cov p{position:absolute;left:60%;top:66.5%;transform:translate(-50%,-50%);margin:0;white-space:nowrap;font:700 1.6rem Caveat,cursive;color:#4a2a0e;background:rgba(255,242,214,.86);border:2px dashed #fff;border-radius:999px;padding:.35rem 1.2rem;animation:pulse 2.6s ease-in-out infinite}
 @keyframes pulse{50%{transform:translate(-50%,-50%) scale(1.07)}}
 @keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
@@ -54,7 +54,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--leaf);outline-o
 @media (prefers-reduced-motion:reduce){.sw,.sp,.txt>*,.txt>.heart{animation:none}}
 /* lock */
 #lock{background:#e0cfb3;overflow:hidden;padding:0}
-.lp{position:absolute;left:50%;top:50%;width:calc(100vh*.5628);width:calc(100dvh*.5628);aspect-ratio:941/1672;transform:translate(-50%,-50%);container-type:inline-size;background:#e0cfb3 url(assets/image2.jpg) center/100% 100% no-repeat}
+.lp{position:absolute;left:50%;top:50%;width:calc(100vh*.5628);width:calc(100dvh*.5628);aspect-ratio:941/1672;transform:translate(-50%,-50%);container-type:inline-size;background:#e0cfb3 url(image2.jpg) center/100% 100% no-repeat}
 .bq{position:absolute;left:28.27%;top:6.76%;width:42.83%;height:42.4%}
 .bq img{position:absolute;inset:0;width:100%;height:100%;display:block}
 .bq .lo{transform-origin:52.6% 100%;animation:lsway 5.8s ease-in-out infinite alternate}
@@ -86,7 +86,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--leaf);outline-o
 @keyframes sh{25%{transform:translateX(-10px)}75%{transform:translateX(10px)}}
 @media (prefers-reduced-motion:reduce){.bq .lo,.bq .up,.bq .up img,.sk,.spk,.hrt,.unl,.pt{animation:none}}
 /* wish */
-#wish{overflow:hidden;padding:0;background:#3a2414;--cardimg:url(assets/image3.jpg)}
+#wish{overflow:hidden;padding:0;background:#3a2414;--cardimg:url(image3.jpg)}
 .wbg{position:absolute;inset:-6%;background:var(--cardimg) center/cover;filter:blur(18px) brightness(.8)}
 .sheet{position:relative;z-index:1;width:min(100vw,calc(100dvh*.62));height:100dvh;overflow:hidden;container-type:inline-size;background:radial-gradient(circle at 30% 12%,#fffaf0,#f7e7bd 75%);padding:calc(7cqw + env(safe-area-inset-top,0px)) 6cqw calc(6cqw + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;text-align:center;color:#5a2a14}
 .sheet::before{content:"";position:absolute;inset:2.4%;border:1.6px solid #d6a23c;pointer-events:none}
@@ -140,7 +140,7 @@ transition:opacity 1.3s ease,visibility 0s 1.3s,filter 1.3s ease;filter:blur(10p
 #memories{background:radial-gradient(circle at 50% 40%,#3a2808,#120c04);z-index:2}
 #vid{width:100%;height:100%;object-fit:contain;display:block;transform:scale(1.05);transition:transform 2.2s ease}
 #memories.on #vid{transform:none}
-#letter{z-index:3;--limg:url(assets/image4.jpg);background:#3a2414}
+#letter{z-index:3;--limg:url(image4.jpg);background:#3a2414}
 .lbg{position:absolute;inset:-6%;background:var(--limg) center/cover;filter:blur(18px) brightness(.7)}
 .lsheet{position:relative;width:100%;height:100%;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px);
 background:var(--limg) center/contain no-repeat;background-origin:content-box;background-clip:content-box;
@@ -173,7 +173,7 @@ canvas{position:fixed;inset:0;pointer-events:none;z-index:9}
 
 <section class="pg" id="lock">
 <div class="lp">
-<div class="bq"><img class="lo" alt="" src="assets/flower1.webp"><div class="up"><img alt="" src="assets/flower2.webp"></div></div>
+<div class="bq"><img class="lo" alt="" src="flower1.webp"><div class="up"><img alt="" src="flower2.webp"></div></div>
 <i class="sk" style="left:26%;top:10%;width:2.6cqw;height:2.6cqw;animation-delay:-0.0s"></i><i class="sk" style="left:68%;top:12%;width:2.2cqw;height:2.2cqw;animation-delay:-0.9s"></i><i class="sk" style="left:72%;top:29%;width:3cqw;height:3cqw;animation-delay:-1.8s"></i><i class="sk" style="left:24%;top:31%;width:2.4cqw;height:2.4cqw;animation-delay:-2.7s"></i><i class="sk" style="left:60%;top:45%;width:2cqw;height:2cqw;animation-delay:-3.6s"></i><i class="sk" style="left:35%;top:48%;width:2.8cqw;height:2.8cqw;animation-delay:-4.5s"></i>
 <svg class="ov" viewBox="0 0 941 1672" aria-hidden="true">
 <g class="spk"><path d="M241 1343L268 1356M236 1368H266M243 1393L268 1380"/></g>
@@ -225,7 +225,7 @@ canvas{position:fixed;inset:0;pointer-events:none;z-index:9}
 </section>
 
 <section class="pg" id="memories">
-<video id="vid" playsinline preload="auto" src="assets/slideshow.mp4"></video>
+<video id="vid" playsinline preload="auto" src="slideshow.mp4"></video>
 </section>
 
 <section class="pg" id="letter">
@@ -234,7 +234,7 @@ canvas{position:fixed;inset:0;pointer-events:none;z-index:9}
 <button class="rp" id="b4">&#8635; Watch again</button>
 </section>
 
-<audio id="bgm" loop preload="auto" src="assets/music.mp3"></audio>
+<audio id="bgm" loop preload="auto" src="music.mp3"></audio>
 <canvas id="cv"></canvas>
 
 <script>
